@@ -1,0 +1,165 @@
+/* Pure-CSS sticky scroll-stacking services section.
+   Kept as plain CSS (not Tailwind @apply) so it is self-contained. */
+
+.sticky-services {
+  position: relative;
+  width: 100%;
+  background: #f5f5f3;
+  overflow: clip;
+  padding-block: clamp(32px, 5vw, 64px);
+}
+
+.sticky-services__heading {
+  position: sticky;
+  top: 80px;
+  z-index: 1;
+  margin: 0 0 clamp(20px, 3vw, 36px);
+  text-align: center;
+  font-family: var(--font-heading, "Manrope"), sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -0.075em;
+  line-height: 1;
+  white-space: nowrap;
+  color: #c7c7c7;
+  font-size: clamp(34px, 10vw, 142px);
+}
+
+.sticky-services__stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(18px, 3vw, 34px);
+}
+
+/* Uniform stepped sticky top — same formula for EVERY card, including the last */
+.sticky-services__stack {
+  --services-sticky-top: 88px;
+  --services-stack-offset: 40px;
+}
+
+.service-card {
+  position: sticky;
+  --card-index: 0;
+  top: calc(var(--services-sticky-top) + (var(--card-index) * var(--services-stack-offset)));
+  z-index: calc(10 + var(--card-index));
+  width: min(72vw, 760px);
+  height: clamp(270px, 39vw, 430px);
+  border-radius: 17px;
+  overflow: hidden;
+  position: sticky;
+  background: #0a0a0a;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 24px 60px -15px rgba(0, 0, 0, 0.28);
+  will-change: top;
+}
+
+.service-card:last-child {
+  margin-bottom: 0;
+}
+
+.service-card__media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.service-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+  pointer-events: none;
+  transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.service-card:hover .service-card__img {
+  transform: scale(1.035);
+}
+
+.service-card__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.82) 0%,
+    rgba(0, 0, 0, 0.18) 42%,
+    rgba(0, 0, 0, 0) 72%
+  );
+  pointer-events: none;
+}
+
+.service-card__content {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  padding: clamp(18px, 2.4vw, 32px);
+  z-index: 2;
+}
+
+.service-card__title {
+  margin: 0;
+  font-family: var(--font-heading, "Manrope"), sans-serif;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  font-size: clamp(1.15rem, 2.6vw, 1.85rem);
+}
+
+.service-card__arrow {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(10px) saturate(120%);
+  color: #ffffff;
+  text-decoration: none;
+  transition:
+    background 200ms ease,
+    transform 200ms ease;
+}
+
+.service-card__arrow:hover {
+  background: rgba(255, 255, 255, 0.28);
+  transform: scale(1.06);
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .sticky-services__stack {
+    --services-sticky-top: 80px;
+    --services-stack-offset: 35px;
+  }
+  .service-card {
+    width: min(82vw, 680px);
+    height: clamp(280px, 54vw, 390px);
+    border-radius: 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .sticky-services__stack {
+    --services-sticky-top: 80px;
+    --services-stack-offset: 20px;
+  }
+  .service-card {
+    width: 92vw;
+    height: clamp(245px, 68vw, 330px);
+    border-radius: 13px;
+  }
+  .service-card__arrow {
+    width: 40px;
+    height: 40px;
+  }
+}

@@ -95,17 +95,17 @@ const TEXT_REVIEWS: TextReview[] = [
 ];
 
 /**
- * Real client video reviews (YouTube Shorts).
- * Posters are the portrait thumbnails YouTube serves for each short, so the
- * card frame shows the real video instead of a placeholder image.
+- Real client video reviews (YouTube Shorts).
+- Posters are the portrait thumbnails YouTube serves for each short, so the
+- card frame shows the real video instead of a placeholder image.
  */
 const VIDEO_REVIEWS: VideoTestimonial[] = [
   {
     id: "v-short-1",
     name: "Client Review",
     role: "Verified Client",
-    poster: "https://i.ytimg.com/vi/hVJBzrNLkLc/oar2.jpg",
-    youtubeId: "hVJBzrNLkLc",
+    poster: "https://i.ytimg.com/vi/-XcvY_fM-A4/oar2.jpg",
+    youtubeId: "-XcvY_fM-A4",
     hasPlayButton: true,
     orangeGlowPosition: "top",
   },
@@ -113,8 +113,8 @@ const VIDEO_REVIEWS: VideoTestimonial[] = [
     id: "v-short-2",
     name: "Client Review",
     role: "Verified Client",
-    poster: "https://i.ytimg.com/vi/D-vVXSsS3sg/oar2.jpg",
-    youtubeId: "D-vVXSsS3sg",
+    poster: "https://i.ytimg.com/vi/OhFzltrxgOA/oar2.jpg",
+    youtubeId: "OhFzltrxgOA",
     hasPlayButton: true,
     orangeGlowPosition: "none",
   },
@@ -122,8 +122,8 @@ const VIDEO_REVIEWS: VideoTestimonial[] = [
     id: "v-short-3",
     name: "Client Review",
     role: "Verified Client",
-    poster: "https://i.ytimg.com/vi/AW8kbBt1rAo/oar2.jpg",
-    youtubeId: "AW8kbBt1rAo",
+    poster: "https://i.ytimg.com/vi/eW8rqvVaMTc/oar2.jpg",
+    youtubeId: "eW8rqvVaMTc",
     hasPlayButton: true,
     orangeGlowPosition: "bottom",
   },
@@ -131,8 +131,8 @@ const VIDEO_REVIEWS: VideoTestimonial[] = [
     id: "v-short-4",
     name: "Client Review",
     role: "Verified Client",
-    poster: "https://i.ytimg.com/vi/il4TJ_jGcwU/oar2.jpg",
-    youtubeId: "il4TJ_jGcwU",
+    poster: "https://i.ytimg.com/vi/5YrQtLrznZA/oar2.jpg",
+    youtubeId: "5YrQtLrznZA",
     hasPlayButton: true,
     orangeGlowPosition: "none",
   },
@@ -197,9 +197,9 @@ function VideoPortraitCard({ item, onClick }: { item: VideoTestimonial; onClick:
 }
 
 /**
- * Vertical marquee column that moves continuously in either "up" or "down" direction.
- * Uses requestAnimationFrame with translate3d and modulo wrapping for 60fps smoothness.
- * Pauses on hover and when offscreen.
+- Vertical marquee column that moves continuously in either "up" or "down" direction.
+- Uses requestAnimationFrame with translate3d and modulo wrapping for 60fps smoothness.
+- Pauses on hover and when offscreen.
  */
 interface VerticalMarqueeColumnProps {
   items: VideoTestimonial[];
@@ -466,8 +466,8 @@ export function TestimonialsSection({
               />
 
               {/* 2-column counter-scrolling grid:
-                  - Left side moves DOWN
-                  - Right side moves UP
+- Left side moves DOWN
+- Right side moves UP
               */}
               <div className="grid grid-cols-2 gap-3 sm:gap-4 h-full pt-[100px] pb-[100px]">
                 <VerticalMarqueeColumn

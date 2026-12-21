@@ -12,20 +12,20 @@ interface ClientFeedbackVideoWidgetProps {
 }
 
 /**
- * ClientFeedbackVideoWidget
- * A small, floating client-video testimonial prompt anchored to the
- * bottom-left with a 15px margin. It stays hidden until the user scrolls
- * past the About Us section (marked with `data-feedback-trigger`), so it
- * never covers the hero. The card has a vibrant orange background with a
- * uniform 4px padding, and clicking it opens a clean, minimal video modal.
+- ClientFeedbackVideoWidget
+- A small, floating client-video testimonial prompt anchored to the
+- bottom-left with a 15px margin. It stays hidden until the user scrolls
+- past the About Us section (marked with `data-feedback-trigger`), so it
+- never covers the hero. The card has a vibrant orange background with a
+- uniform 4px padding, and clicking it opens a clean, minimal video modal.
  */
 export function ClientFeedbackVideoWidget({
   // Real client review short — the same video used in the Client Stories section.
-  videoUrl = "https://www.youtube.com/embed/hVJBzrNLkLc?autoplay=1&rel=0&modestbranding=1&playsinline=1&iv_load_policy=3",
-  thumbnailUrl = "https://i.ytimg.com/vi/hVJBzrNLkLc/oar2.jpg",
-  clientName = "Caral Richard",
-  clientCompany = "Verified Client",
-  quote = "Pretom Sarkar is very knowledgeable about Facebook Ads. The campaign was built quickly and produced 3 leads within the first 24 hours. Thanks to the agency PreJoy Digital and their members!",
+  videoUrl = "https://www.youtube.com/embed/-XcvY_fM-A4?autoplay=1&rel=0&modestbranding=1&playsinline=1&iv_load_policy=3",
+  thumbnailUrl = "https://i.ytimg.com/vi/-XcvY_fM-A4/oar2.jpg",
+  clientName = "Fritz Bosqute",
+  clientCompany = "Owner, Heritage International",
+  quote = "Working with PreJoy Digital was a great experience! Very professional and result-driven service. They have made my business profitable.",
 }: ClientFeedbackVideoWidgetProps) {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [dismissed, setDismissed] = useState(false);

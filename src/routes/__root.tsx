@@ -142,6 +142,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
+      {
+        rel: "icon",
+        type: "image/webp",
+        href: "https://res.cloudinary.com/ftc5vkht/image/upload/v1797876588/Perjoy_fav_web.webp",
+      },
+      {
+        rel: "apple-touch-icon",
+        href: "https://res.cloudinary.com/ftc5vkht/image/upload/v1797876588/Perjoy_fav_web.webp",
+      },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       // Warm YouTube's origins so the first review video starts without a stall.

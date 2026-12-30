@@ -236,10 +236,10 @@ export function PrivacyPolicyPage() {
                   You may request access to, correction of, or deletion of your personal information
                   at any time by contacting us at{" "}
                   <a
-                    href="mailto:prejoydigital@gmail.com"
+                    href="mailto:hello@prejoydigital.com"
                     className="font-semibold text-blue-600 hover:underline"
                   >
-                    prejoydigital@gmail.com
+                    hello@prejoydigital.com
                   </a>
                   .
                 </p>
@@ -258,7 +258,7 @@ export function PrivacyPolicyPage() {
               </div>
               <div className="flex flex-wrap items-center gap-2.5">
                 <a
-                  href="mailto:prejoydigital@gmail.com"
+                  href="mailto:hello@prejoydigital.com"
                   className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#0d1a2b] hover:bg-slate-800 text-white font-heading font-semibold text-xs transition-colors"
                 >
                   <Mail className="w-3.5 h-3.5 text-orange-400" />

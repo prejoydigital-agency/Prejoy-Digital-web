@@ -14,7 +14,7 @@ export type JsonLd = Record<string, unknown>;
 
 export const ORG_NAME = "PreJoy Digital";
 export const ORG_LEGAL_NAME = "PreJoy Digital LLC";
-export const ORG_EMAIL = "prejoydigital@gmail.com";
+export const ORG_EMAIL = "hello@prejoydigital.com";
 export const ORG_PHONE = "+8801935406682";
 export const ORG_PHONE_DISPLAY = "+880 1935-406682";
 export const ORG_FACEBOOK = "https://www.facebook.com/prejoydigital";

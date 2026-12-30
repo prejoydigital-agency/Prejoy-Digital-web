@@ -120,10 +120,10 @@ function ContactPage() {
                       Email
                     </div>
                     <a
-                      href="mailto:prejoydigital@gmail.com"
+                      href="mailto:hello@prejoydigital.com"
                       className="mt-0.5 block text-sm font-semibold text-slate-900 hover:text-blue-600 transition-colors break-all"
                     >
-                      prejoydigital@gmail.com
+                      hello@prejoydigital.com
                     </a>
                   </div>
                 </div>

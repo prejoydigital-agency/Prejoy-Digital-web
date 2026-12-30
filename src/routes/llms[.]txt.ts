@@ -33,7 +33,7 @@ export const Route = createFileRoute("/llms.txt")({
 - [Contact & Book a Free Strategy Call](${origin}/contact): Calendar booking, email and WhatsApp contact.
 
 ## Contact
-- Email: prejoydigital@gmail.com
+- Email: hello@prejoydigital.com
 - Phone / WhatsApp: +880 1935-406682
 - Facebook: https://www.facebook.com/prejoydigital
 

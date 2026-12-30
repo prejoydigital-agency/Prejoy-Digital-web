@@ -7,6 +7,8 @@ export interface StatCardData {
   label: string;
   icon: LucideIcon;
   tone: "dark" | "light" | "orange";
+  /** Optional small link rendered under the label. */
+  link?: { href: string; label: string } | undefined;
 }
 
 export interface AnimatedStatsGridProps {
@@ -183,6 +185,14 @@ export function AnimatedStatsGrid({
                 >
                   {stat.label}
                 </div>
+                {stat.link && (
+                  <a
+                    href={stat.link.href}
+                    className={`mt-1 inline-block font-body text-xs font-semibold hover:underline ${tone.label}`}
+                  >
+                    {stat.link.label}
+                  </a>
+                )}
               </div>
             </motion.div>
           );

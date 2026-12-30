@@ -372,6 +372,7 @@ export function TestimonialsSection({
 
   return (
     <section
+      id="reviews"
       aria-label="Client testimonials"
       className="py-[60px] lg:py-[80px] bg-white border-t border-slate-100 overflow-hidden"
     >

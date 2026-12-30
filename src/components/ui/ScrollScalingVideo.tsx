@@ -500,10 +500,10 @@ export function ScrollScalingVideo({
                 </div>
                 <div>
                   <div className="font-heading font-semibold text-2xl sm:text-3xl lg:text-4xl text-slate-900 tracking-tight">
-                    300+
+                    500+
                   </div>
                   <div className="font-body text-slate-500 text-xs sm:text-sm font-medium mt-0.5 sm:mt-1">
-                    Brands Helped Worldwide
+                    Client Projects Completed
                   </div>
                 </div>
               </motion.div>
@@ -524,10 +524,10 @@ export function ScrollScalingVideo({
                 </div>
                 <div>
                   <div className="font-heading font-semibold text-2xl sm:text-3xl lg:text-4xl text-slate-900 tracking-tight">
-                    45M+
+                    90%
                   </div>
                   <div className="font-body text-[#b45309] text-xs sm:text-sm font-medium mt-0.5 sm:mt-1">
-                    Client Revenue Tracked
+                    Five-Star Reviews
                   </div>
                 </div>
               </motion.div>
@@ -547,11 +547,11 @@ export function ScrollScalingVideo({
                   <Award className="w-4 h-4 sm:w-5 sm:h-5 text-[#fe7304]" />
                 </div>
                 <div>
-                  <div className="font-heading font-semibold text-2xl sm:text-3xl lg:text-4xl text-white tracking-tight">
-                    98.4%
+                  <div className="font-heading font-semibold text-base sm:text-2xl lg:text-[28px] text-white tracking-tight">
+                    Meta + Google
                   </div>
                   <div className="font-body text-white/70 text-xs sm:text-sm font-medium mt-0.5 sm:mt-1">
-                    Client Retention Rate
+                    Ads, Tracking &amp; Landing Pages
                   </div>
                 </div>
               </motion.div>

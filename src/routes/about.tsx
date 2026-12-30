@@ -56,10 +56,21 @@ export const Route = createFileRoute("/about")({
 });
 
 const STATS = [
-  { value: "5", label: "Specialists On Your Account", icon: Users, tone: "dark" as const },
-  { value: "300+", label: "Brands Helped Worldwide", icon: Briefcase, tone: "light" as const },
-  { value: "45M+", label: "Client Revenue Tracked", icon: Trophy, tone: "orange" as const },
-  { value: "98.4%", label: "Client Retention Rate", icon: Award, tone: "dark" as const },
+  { value: "5", label: "Named Specialists, Shown Below", icon: Users, tone: "dark" as const },
+  { value: "500+", label: "Client Projects Completed", icon: Briefcase, tone: "light" as const },
+  {
+    value: "90%",
+    label: "Five-Star Client Reviews",
+    icon: Trophy,
+    tone: "orange" as const,
+    link: { href: "#reviews", label: "See our reviews ↓" },
+  },
+  {
+    value: "Weekly",
+    label: "Optimization & Live Reporting",
+    icon: Award,
+    tone: "dark" as const,
+  },
 ];
 
 const MISSION_VISION = [

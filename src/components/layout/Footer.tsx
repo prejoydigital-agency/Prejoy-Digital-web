@@ -1,7 +1,16 @@
 import React from "react";
 import { Link } from "@tanstack/react-router";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
-import { Sparkles, Mail, Phone, ArrowUpRight, Facebook, Map } from "lucide-react";
+import {
+  Sparkles,
+  Mail,
+  Phone,
+  ArrowUpRight,
+  Facebook,
+  Instagram,
+  Linkedin,
+  Map,
+} from "lucide-react";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -43,6 +52,24 @@ export function Footer() {
                 aria-label="WhatsApp"
               >
                 <WhatsAppIcon className="w-4 h-4" />
+              </a>
+              <a
+                href="https://www.instagram.com/prejoydigital/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-9 h-9 rounded-full bg-[#E4405F] flex items-center justify-center text-white"
+                aria-label="Instagram"
+              >
+                <Instagram className="w-4 h-4" />
+              </a>
+              <a
+                href="https://www.linkedin.com/company/prejoydigital"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-9 h-9 rounded-full bg-[#0A66C2] flex items-center justify-center text-white"
+                aria-label="LinkedIn"
+              >
+                <Linkedin className="w-4 h-4" />
               </a>
             </div>
           </div>

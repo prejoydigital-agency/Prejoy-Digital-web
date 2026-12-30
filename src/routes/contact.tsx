@@ -5,7 +5,7 @@ import { SCurveOrangeGradientBackground } from "@/components/ui/SCurveOrangeGrad
 import { CalEmbed } from "@/components/ui/CalEmbed";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { motion } from "framer-motion";
-import { Mail, Phone, Facebook, ChevronRight } from "lucide-react";
+import { Mail, Phone, Facebook, Instagram, Linkedin, ChevronRight } from "lucide-react";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -169,6 +169,24 @@ function ContactPage() {
                     aria-label="WhatsApp"
                   >
                     <WhatsAppIcon className="w-4 h-4" />
+                  </a>
+                  <a
+                    href="https://www.instagram.com/prejoydigital/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="p-2.5 rounded-xl bg-[#E4405F] text-white"
+                    aria-label="Instagram"
+                  >
+                    <Instagram className="w-4 h-4" />
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/company/prejoydigital"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="p-2.5 rounded-xl bg-[#0A66C2] text-white"
+                    aria-label="LinkedIn"
+                  >
+                    <Linkedin className="w-4 h-4" />
                   </a>
                 </div>
               </div>
